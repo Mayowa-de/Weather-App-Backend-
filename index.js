@@ -6,6 +6,7 @@ import weatherAssistantRoute from "./src/Routes/WeatherAssistantRoute.js"
 
 dotenv.config()
 const app = express()
+app.set("trust proxy", true)
 app.use(cors())
 app.use(express.json())
 app.use('/api', fetchWeatherDataRoute)
