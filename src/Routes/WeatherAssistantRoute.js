@@ -1,8 +1,10 @@
 import express from "express"
-const router = express.Router()
 import  responseAssistant  from "../Controller/ControllerWeather.js"
 
+const router = express.Router()
 router.post('/assistant', responseAssistant)
 
-
 export default router
+
+
+

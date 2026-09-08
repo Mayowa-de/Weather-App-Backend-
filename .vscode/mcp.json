@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "rest-client": {
+      "type": "stdio",
+      "command": "C:\\Users\\PROBOOK 440 G1\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "args": [
+        "c:\\Users\\PROBOOK 440 G1\\.vscode\\extensions\\johncole.restclient-mcp-1.7.0\\dist\\mcp-server.mjs"
+      ],
+      "cwd": "c:\\Users\\PROBOOK 440 G1\\.vscode\\extensions\\johncole.restclient-mcp-1.7.0"
+    }
+  }
+}
