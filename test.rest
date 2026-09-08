@@ -1,0 +1,11 @@
+### FETCH WEATHER DATA
+GET http://localhost:3000/api/weather?latitude=48.8566&longitude=2.3522
+###
+GET https://api.open-meteo.com/v1/forecast?latitude=48.8566&longitude=2.3522&current_weather=true
+### WEATHER ASSISTANT
+POST http://localhost:3000/api/assistant
+Content-Type: application/json
+
+{
+  "prompt": "What's the weather like today?"
+}
